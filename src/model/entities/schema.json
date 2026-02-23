@@ -1,0 +1,112 @@
+{
+    
+  "Record": {
+    "type": "object",
+    "required": ["title", "department", "category"],
+    "properties": {
+      "title": {
+        "type": "string",
+        "description": "Record title"
+      },
+      "description": {
+        "type": "string",
+        "description": "Detailed description of the record"
+      },
+      "record_number": {
+        "type": "string",
+        "description": "Unique record identifier"
+      },
+      "department": {
+        "type": "string",
+        "enum": [
+          "Finance",
+          "Human Resources",
+          "Legal",
+          "Operations",
+          "IT",
+          "Marketing",
+          "Sales",
+          "Executive"
+        ],
+        "description": "Department owning the record"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "Contract",
+          "Policy",
+          "Report",
+          "Correspondence",
+          "Invoice",
+          "Personnel",
+          "Legal Document",
+          "Technical Document",
+          "Other"
+        ],
+        "description": "Record category"
+      },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Tags for classification"
+      },
+      "confidentiality": {
+        "type": "string",
+        "enum": ["Public", "Internal", "Confidential", "Restricted"],
+        "default": "Internal",
+        "description": "Confidentiality level"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "Draft",
+          "Active",
+          "Archived",
+          "Pending Disposal",
+          "Disposed",
+          "Legal Hold"
+        ],
+        "default": "Draft",
+        "description": "Record lifecycle status"
+      },
+      "retention_period_months": {
+        "type": "number",
+        "description": "Retention period in months"
+      },
+      "retention_expiry_date": {
+        "type": "string",
+        "format": "date",
+        "description": "Date when retention expires"
+      },
+      "file_urls": {
+        "type": "array",
+        "items": { "type": "string", "format": "uri" },
+        "description": "Attached file URLs"
+      },
+      "file_names": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Original file names"
+      },
+      "related_records": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "IDs of related records"
+      },
+      "version": {
+        "type": "number",
+        "default": 1,
+        "description": "Current version number"
+      },
+      "is_checked_out": {
+        "type": "boolean",
+        "default": false,
+        "description": "Whether record is checked out for editing"
+      },
+      "checked_out_by": {
+        "type": "string",
+        "description": "Email of user who checked out"
+      }
+    }
+  }
+}

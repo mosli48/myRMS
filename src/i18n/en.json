@@ -1,0 +1,156 @@
+{
+  "temp": {
+    "common": {
+      "view_all": "View all"
+    },
+    "applications": {
+      "recent": {
+        "title": "Recent Applications"
+      },
+      "empty": {
+        "title": "No applications yet",
+        "subtitle": "Start by adding a job posting"
+      }
+    },
+    "status": {
+      "wishlist": "Wishlist",
+      "applied": "Applied",
+      "screening": "Screening",
+      "interview": "Interview",
+      "offer": "Offer",
+      "rejected": "Rejected",
+      "withdrawn": "Withdrawn"
+    }
+  },
+  "dashboard": {
+    "title": "Career Wizard",
+    "subtitle": "Your AI-powered job application assistant",
+    "welcome_back": "Welcome back, {{name}}",
+    "welcome_desc": "Here's what's happening with your records today.",
+
+    "stats": {
+      "total": "Total Applications",
+      "active": "Active Applications",
+      "interview": "Interviews",
+      "average": "Avg Fit Score"
+    },
+    "upcoming_fu": {
+      "title": "Upcoming Follow-ups",
+      "no_fu": "No follow-ups scheduled"
+    },
+    "quick_actions": {
+      "title": "Quick Actions",
+      "add_job": "Add New Job",
+      "edit_profile": "Edit Profile",
+      "view_tracker": "View Tracker"
+    }
+  },
+  "nav": {
+    "Dashboard": "Dashboard",
+    "Tracker": "Tracker",
+    "Jobs": "Jobs",
+    "Profile": "Profile",
+    "Analytics": "Analytics",
+    "Interviews": "Interviews",
+    "Interview-Prep": "Preparation",
+    "Quick-Apply": "Apply"
+  },
+  "profile": {
+    "title": "Master Profile",
+    "subtitle": "Your comprehensive career repository",
+    "bio": "Bio",
+    "experience": "Experience",
+    "skills": "Skills",
+    "projects": "Projects",
+    "education": "Education"
+  },
+  "interviews": {
+    "calendar": "Calendar",
+    "list": "List"
+  },
+  "quickapply": {
+    "header": {
+      "title": "Quick Apply Assistant",
+      "subtitle": "Pre-filled fields ready to copy into application forms"
+    },
+    "howTo": {
+      "title": "How to Use",
+      "description": "All your profile data is ready to copy. Click the copy button next to each field to paste into job application forms. This saves you time and ensures consistency across applications."
+    },
+    "tips": {
+      "title": "⚡ Pro Tips",
+      "items": {
+        "keepOpen": "Keep this tab open while filling out applications for easy copying",
+        "updateProfile": "Update your Master Profile regularly to keep this data fresh",
+        "customizeSummary": "Customize your summary for different types of roles before copying"
+      }
+    },
+    "fields": {
+      "fullName": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "linkedin": "LinkedIn URL",
+      "portfolio": "Portfolio/Website",
+      "location": "Location",
+      "summary": "Summary/About",
+      "position": "Current/Most Recent Position",
+      "years": "Years of Experience",
+      "skills": "Skills (comma-separated)",
+      "education": "Education",
+      "degree": "Highest Degree",
+      "positionAt": "{{role}} at {{company}}",
+      "yearsExperience": "{{years}}+ years"
+    },
+    "placeholders": {
+      "email": "your.email@example.com"
+    },
+    "toast": {
+      "copied": "{{field}} copied"
+    }
+  },
+  "aianalyser": {
+    "ui": {
+      "title": "Smart Job Analysis 222",
+      "description": "Paste a job posting URL to get AI-suggested answers for custom application questions",
+      "analyzing_1": "Analyzing",
+      "analyze_1": "Analyze",
+      "ai_suggested_answers": "AI-Suggested Answers",
+      "position_01": "Position",
+      "required_01": "Required",
+      "question_01": "Question",
+      "urlplaceholder": "Paste job posting URL...",
+      "dashboard": {
+        "title": "Career Wizard",
+        "subtitle": "Your AI-powered job application assistant"
+      },
+      "stats": {
+        "totalApplications": "Total Applications",
+        "activeApplications": "Active Applications",
+        "interviews": "Interviews",
+        "avgFitScore": "Avg Fit Score"
+      }
+    },
+    "dt": {
+      "company_name": "TechCorp Inc 333",
+      "role_title": "Senior Software Engineer",
+      "required_skills": [
+        "React33",
+        "Node.js",
+        "TypeScript",
+        "AWS"
+      ],
+      "experience": "5+ years",
+      "education": "Bachelor's in Computer Science or equivalent",
+      "custom_questions": [
+        "Why do you want to work at TechCorp?",
+        "Describe your experience with React and TypeScript",
+        "What's your approach to code reviews?"
+      ],
+      "suggested_answers": [
+        "I'm excited about TechCorp's mission and culture. With my 3+ years of experience in React and Node.js, I believe I can contribute meaningfully to your team while growing professionally.",
+        "I've been working with React for 5+ years, building scalable applications. At TechFlow Inc, I Architected and built real-time collaboration features using WebSockets, reducing sync latency by 60...",
+        "I view code reviews as collaborative learning opportunities. I focus on code quality, readability, and knowledge sharing. I provide constructive feedback and am open to receiving it."
+      ]
+    }
+  }
+}

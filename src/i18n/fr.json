@@ -1,0 +1,149 @@
+{
+  "temp": {
+    "common": {
+      "view_all": "Voir tout"
+    },
+    "applications": {
+      "recent": {
+        "title": "Candidatures récentes"
+      },
+      "empty": {
+        "title": "Aucune candidature pour le moment",
+        "subtitle": "Commencez par ajouter une offre d'emploi"
+      }
+    },
+    "status": {
+      "wishlist": "Liste de souhaits",
+      "applied": "Candidature envoyée",
+      "screening": "Sélection",
+      "interview": "Entretien",
+      "offer": "Offre",
+      "rejected": "Refusée",
+      "withdrawn": "Retirée"
+    }
+  },
+  "dashboard": {
+    "title": "Assistant de carrière",
+    "subtitle": "Votre assistant IA pour les candidatures",
+    "stats": {
+      "total": "Total des candidatures",
+      "active": "Candidatures actives",
+      "interview": "Entretiens",
+      "average": "Score d’adéquation moyen"
+    },
+    "upcoming_fu": {
+      "title": "Relances à venir",
+      "no_fu": "Aucune relance planifiée"
+    },
+    "quick_actions": {
+      "title": "Actions rapides",
+      "add_job": "Ajouter une offre",
+      "edit_profile": "Modifier le profil",
+      "view_tracker": "Voir le suivi"
+    }
+  },
+  "nav": {
+    "Dashboard": "Tableau de bord",
+    "Tracker": "Suivre",
+    "Jobs": "Emplois",
+    "Profile": "Profil",
+    "Analytics": "Analytiques",
+    "Interviews": "Interviews",
+    "Interview-Prep": "Preparation",
+    "Quick-Apply": "Candidature"
+  },
+  "profile": {
+    "title": "Profil Principal",
+    "subtitle": "Votre référentiel complet de carrière",
+    "bio": "Biographie",
+    "experience": "Expérience",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "education": "Éducation"
+  },
+  "quickapply": {
+    "header": {
+      "title": "Assistant de candidature rapide",
+      "subtitle": "Champs préremplis prêts à être copiés dans les formulaires de candidature"
+    },
+    "howTo": {
+      "title": "Comment utiliser",
+      "description": "Toutes les données de votre profil sont prêtes à être copiées. Cliquez sur le bouton de copie à côté de chaque champ pour les coller dans les formulaires de candidature. Cela vous fait gagner du temps et garantit la cohérence entre les candidatures."
+    },
+    "tips": {
+      "title": "⚡ Conseils pro",
+      "items": {
+        "keepOpen": "Gardez cet onglet ouvert pendant que vous remplissez vos candidatures pour copier facilement",
+        "updateProfile": "Mettez régulièrement à jour votre profil principal pour garder ces données à jour",
+        "customizeSummary": "Personnalisez votre résumé selon le type de poste avant de le copier"
+      }
+    },
+    "fields": {
+      "fullName": "Nom complet",
+      "email": "Adresse e-mail",
+      "phone": "Téléphone",
+      "linkedin": "URL LinkedIn",
+      "portfolio": "Portfolio / Site web",
+      "location": "Localisation",
+      "summary": "Résumé / À propos",
+      "position": "Poste actuel ou le plus récent",
+      "years": "Années d’expérience",
+      "skills": "Compétences (séparées par des virgules)",
+      "education": "Formation",
+      "degree": "Diplôme le plus élevé",
+      "positionAt": "{{role}} chez {{company}}",
+      "yearsExperience": "{{years}}+ ans"
+    },
+    "placeholders": {
+      "email": "votre.email@exemple.com"
+    },
+    "toast": {
+      "copied": "{{field}} copié"
+    }
+  },
+  "aianalyser": {
+    "ui": {
+      "title": "Analyse intelligente d’emploi 222",
+      "description": "Collez l’URL d’une offre d’emploi pour obtenir des réponses suggérées par l’IA aux questions personnalisées de candidature",
+      "analyzing_1": "Analyse en cours",
+      "analyze_1": "Analyser",
+      "ai_suggested_answers": "Réponses suggérées par l’IA",
+      "position_01": "Poste",
+      "required_01": "Requis",
+      "question_01": "Question",
+      "urlplaceholder": "Collez l’URL de l’offre d’emploi...",
+      "dashboard": {
+        "title": "Assistant de carrière",
+        "subtitle": "Votre assistant de candidature alimenté par l’IA"
+      },
+      "stats": {
+        "totalApplications": "Candidatures totales",
+        "activeApplications": "Candidatures actives",
+        "interviews": "Entretiens",
+        "avgFitScore": "Score moyen d’adéquation"
+      }
+    },
+    "dt": {
+      "company_name": "TechCorp Inc 333",
+      "role_title": "Ingénieur logiciel senior",
+      "required_skills": [
+        "React33",
+        "Node.jsFR",
+        "TypeScriptFR",
+        "AWSFR"
+      ],
+      "experience": "5+ ans",
+      "education": "Licence en informatique ou équivalent",
+      "custom_questions": [
+        "Pourquoi souhaitez-vous travailler chez TechCorp ?",
+        "Décrivez votre expérience avec React et TypeScript",
+        "Quelle est votre approche des revues de code ?"
+      ],
+      "suggested_answers": [
+        "Je suis enthousiaste à propos de la mission et de la culture de TechCorp. Avec plus de 3 ans d’expérience en React et Node.js, je pense pouvoir contribuer de manière significative à votre équipe tout en évoluant professionnellement.",
+        "Je travaille avec React depuis plus de 5 ans en développant des applications évolutives. Chez TechFlow Inc, j’ai conçu et développé des fonctionnalités de collaboration en temps réel à l’aide de WebSockets, réduisant la latence de synchronisation de 60...",
+        "Je considère les revues de code comme des opportunités d’apprentissage collaboratif. Je me concentre sur la qualité du code, la lisibilité et le partage des connaissances. Je fournis des retours constructifs et je suis ouvert à en recevoir."
+      ]
+    }
+  }
+}
